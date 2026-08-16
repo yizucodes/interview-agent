@@ -1,3 +1,5 @@
+
+
 # Project Interview Coach
 
 An AI-powered technical interviewer that conducts voice-based interviews about your project. Built with LiveKit for real-time voice communication and RAG (Retrieval Augmented Generation) for context-aware questioning.
@@ -28,7 +30,7 @@ The video covers:
 
 ### Prerequisites
 
-- **Python 3.11+** with `uv` package manager ([install uv](https://github.com/astral-sh/uv))
+- **Python 3.9+** with `uv` package manager ([install uv](https://github.com/astral-sh/uv))
 - **Node.js 18+** and npm
 - **LiveKit Cloud Account** ([sign up free](https://cloud.livekit.io))
 - **API Keys:**
@@ -476,4 +478,3 @@ This project is for educational purposes. Check with LiveKit, OpenAI, AssemblyAI
 ---
 
 **Built with ❤️ using LiveKit, OpenAI, and modern web technologies**
-
